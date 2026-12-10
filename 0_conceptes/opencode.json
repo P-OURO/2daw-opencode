@@ -1,5 +1,12 @@
 {
     "$schema": "https://opencode.ai/config.json",
+    "permissions": [
+        {
+            "action": "external_directory",
+            "resource": "*",
+            "effect": "deny"
+        }
+    ],
     "model": "opencode/big-pickle",
     "providers": {
         "opencode": {
